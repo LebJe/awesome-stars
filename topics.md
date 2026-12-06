@@ -439,7 +439,7 @@
 ## automation 
 
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [r-darwish/topgrade](https://github.com/r-darwish/topgrade) - Upgrade everything
 - [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) - Staggeringly powerful macOS desktop automation with Lua
 - [fastlane/fastlane](https://github.com/fastlane/fastlane) - 🚀 The easiest way to automate building and releasing your iOS and Android apps
@@ -1133,7 +1133,7 @@
 - [httpie/cli](https://github.com/httpie/cli) - 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.
 - [lapce/lapce](https://github.com/lapce/lapce) - Lightning-fast and Powerful Code Editor written in Rust
 - [DevToys-app/DevToys](https://github.com/DevToys-app/DevToys) - A Swiss Army knife for developers.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [rs/curlie](https://github.com/rs/curlie) - The power of curl, the ease of use of httpie.
 - [swiftwasm/WasmTransformer](https://github.com/swiftwasm/WasmTransformer) - A Swift package for reading, writing, and transformation of WebAssembly binaries
 - [AnswerDotAI/nbdev](https://github.com/AnswerDotAI/nbdev) - Create delightful software with Jupyter Notebooks
@@ -2830,7 +2830,7 @@
 - [dduan/Markra](https://github.com/dduan/Markra) - An open-source Markdown-to-JIRA syntax editor written in SwiftUI for macOS
 - [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better 'df' alternative
 - [michaeleisel/zld](https://github.com/michaeleisel/zld) - A faster version of Apple's linker
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [moreSwift/swift-bundler](https://github.com/moreSwift/swift-bundler) - An Xcodeproj-less tool for creating cross-platform Swift apps.
 - [Saelyria/Artemis](https://github.com/Saelyria/Artemis) - Write GraphQL queries like SwiftUI views - no strings, no dictionaries.
 - [friedrichweise/wechsel](https://github.com/friedrichweise/wechsel) - use your keyboard to manage bluetooth connections on macOS
@@ -4445,7 +4445,7 @@
 
 - [cavaldos/Ice](https://github.com/cavaldos/Ice) - Ice — free & open-source menu bar manager for macOS. Hide and organize menu bar icons (best free Bartender / Hidden Bar / Vanilla alternative) with Ice Bar, hotkeys, themes & notch support.
 - [nuttyartist/notes](https://github.com/nuttyartist/notes) - Fast and beautiful note-taking app written in C++. Write down your thoughts.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [deseven/iCanHazShortcut](https://github.com/deseven/iCanHazShortcut) - simple shortcut manager for macOS
 - [sayanarijit/xplr](https://github.com/sayanarijit/xplr) - A hackable, minimal, fast TUI file explorer
 - [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders.
@@ -5307,7 +5307,7 @@
 - [apple/swift-distributed-actors](https://github.com/apple/swift-distributed-actors) - Peer-to-peer cluster implementation for Swift Distributed Actors
 - [rhummelmose/BluetoothKit](https://github.com/rhummelmose/BluetoothKit) - Easily communicate between iOS/OSX devices using BLE
 - [llvm-swift/LLVMSwift](https://github.com/llvm-swift/LLVMSwift) - A Swift wrapper for the LLVM C API (version 11.0)
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [moreSwift/swift-bundler](https://github.com/moreSwift/swift-bundler) - An Xcodeproj-less tool for creating cross-platform Swift apps.
 - [stackotter/delta-client](https://github.com/stackotter/delta-client) - An open source Minecraft Java Edition client built for speed.
 - [Saelyria/Artemis](https://github.com/Saelyria/Artemis) - Write GraphQL queries like SwiftUI views - no strings, no dictionaries.
@@ -5672,7 +5672,7 @@
 - [sparrowcode/AlertKit](https://github.com/sparrowcode/AlertKit) - Native alert from Apple Music & Feedback. Contains Done, Heart & Message and other presets.
 - [dduan/Markra](https://github.com/dduan/Markra) - An open-source Markdown-to-JIRA syntax editor written in SwiftUI for macOS
 - [swiftui-library/hstack-snap-to-scroll](https://github.com/swiftui-library/hstack-snap-to-scroll) - Easy-to-use HStack that snaps to elements on scroll.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program in any language.
+- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [stackotter/delta-client](https://github.com/stackotter/delta-client) - An open source Minecraft Java Edition client built for speed.
 - [nalexn/clean-architecture-swiftui](https://github.com/nalexn/clean-architecture-swiftui) - SwiftUI sample app using Clean Architecture. Examples of working with SwiftData persistence, networking, dependency injection, unit testing, and more.
 - [amosgyamfi/open-swiftui-animations](https://github.com/amosgyamfi/open-swiftui-animations) - You don't need an animation library to add a simple effect to your SwiftUI app. Create it yourself with SwiftUI. This repo inspires you to add helpful and expressive SwiftUI animations like loading/pr
