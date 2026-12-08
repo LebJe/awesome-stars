@@ -2249,7 +2249,7 @@
 - [attaswift/BigInt](https://github.com/attaswift/BigInt) - Arbitrary-precision arithmetic in pure Swift
 - [rhummelmose/BluetoothKit](https://github.com/rhummelmose/BluetoothKit) - Easily communicate between iOS/OSX devices using BLE
 - [llvm-swift/LLVMSwift](https://github.com/llvm-swift/LLVMSwift) - A Swift wrapper for the LLVM C API (version 11.0)
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [moreSwift/swift-bundler](https://github.com/moreSwift/swift-bundler) - An Xcodeproj-less tool for creating cross-platform Swift apps.
 - [stackotter/delta-client](https://github.com/stackotter/delta-client) - An open source Minecraft Java Edition client built for speed.
 - [Longhanks/swiftmine](https://github.com/Longhanks/swiftmine) - Example using Qlift to consume Qt APIs from Swift
