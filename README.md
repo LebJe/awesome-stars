@@ -1435,7 +1435,7 @@
 
 ## Rust 
 
-- [astral-app/astral](https://github.com/astral-app/astral) - 🌌 Native client mod for Discord on iOS and Android, with Lua plugins.
+- [astral-app/astral](https://github.com/astral-app/astral) - 🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.
 - [lumen-oss/lux](https://github.com/lumen-oss/lux) - A luxurious package manager for Lua and Luau
 - [iDescriptor/iDescriptor](https://github.com/iDescriptor/iDescriptor) - privacy-first, open-source and free idevice management tool written in Rust and Qt
 - [plyght/wax](https://github.com/plyght/wax) - wax is a fast Homebrew-compatible package manager, built in Rust.
@@ -2686,7 +2686,7 @@
 - [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ads & trackers blocking DNS server
 - [dmilin1/hydra](https://github.com/dmilin1/hydra) - A Reddit reader app based on Apollo that doesn't need an API key to function
 - [nab138/CrossCode](https://github.com/nab138/CrossCode) - iOS Development IDE for windows/linux
-- [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound) - 📱 Cross-platform Discord mobile modification focused on control, stability, and customisation.
+- [marioparaschiv/unbound](https://github.com/marioparaschiv/unbound) - 📱 Cross-platform Discord (React Native) mobile modification focused on control, stability, and customisation.
 - [Legcord/Legcord](https://github.com/Legcord/Legcord) - Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.
 - [yaegassy/coc-csharp-ls](https://github.com/yaegassy/coc-csharp-ls) - csharp-language-server (csharp-ls) extension for coc.nvim
 - [omochi/swift-string-counter-web](https://github.com/omochi/swift-string-counter-web) - Counting characters of string in Swift is difficult!
