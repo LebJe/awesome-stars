@@ -2511,7 +2511,7 @@
 - [atom/atom](https://github.com/atom/atom) - :atom: The hackable text editor
 - [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [miurahr/aqtinstall](https://github.com/miurahr/aqtinstall) - aqt: Another (unofficial) Qt  CLI  Installer on multi-platforms
-- [darlinghq/darling-dmg](https://github.com/darlinghq/darling-dmg) - FUSE module for .dmg files (containing an HFS+ filesystem)
+- [darlinghq/darling-dmg](https://github.com/darlinghq/darling-dmg) - FUSE module for .dmg files or raw disk images containing an HFS/HFS+/HFSX/APFS filesystem
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) - ALL IN ONE Hacking Tool For Hackers
 - [moreSwift/swift-cross-ui](https://github.com/moreSwift/swift-cross-ui) - A cross-platform declarative UI framework, inspired by SwiftUI.
 - [drogonframework/drogon](https://github.com/drogonframework/drogon) - Drogon: A C++14/17/20 based HTTP web application framework running on Linux/macOS/Unix/Windows
@@ -3327,6 +3327,7 @@
 
 ## others 
 
+- [Jfishin/MacShack](https://github.com/Jfishin/MacShack) - Play your Mac and Windows games on an iPhone or iPad. No jailbreak.
 - [ammaarreshi/WindowsiOS](https://github.com/ammaarreshi/WindowsiOS) - Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU, UEFI/ACPI/NVMe/xHCI/NetKVM, and Surface Laptop Ultra clamshell UI
 - [Alien4042x/BeamMP-Launcher](https://github.com/Alien4042x/BeamMP-Launcher) - BeamMP Launcher for MacOS(Wine)
 - [bagumamartin/BitChord](https://github.com/bagumamartin/BitChord) - A modern YouTube music client with clean aesthetics inspired from Apple Music.
