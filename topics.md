@@ -3326,6 +3326,7 @@
 
 ## others 
 
+- [razzsecdev/Auvio](https://github.com/razzsecdev/Auvio) - BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android
 - [Jfishin/MacShack](https://github.com/Jfishin/MacShack) - Play your Mac and Windows games on an iPhone or iPad. No jailbreak.
 - [ammaarreshi/WindowsiOS](https://github.com/ammaarreshi/WindowsiOS) - Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU, UEFI/ACPI/NVMe/xHCI/NetKVM, and Surface Laptop Ultra clamshell UI
 - [Alien4042x/BeamMP-Launcher](https://github.com/Alien4042x/BeamMP-Launcher) - BeamMP Launcher for MacOS(Wine)
