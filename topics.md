@@ -867,7 +867,7 @@
 
 ## compiler 
 
-- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-th
+- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.
 - [edubart/nelua-lang](https://github.com/edubart/nelua-lang) - Minimal, efficient, statically-typed and meta-programmable systems programming language heavily inspired by Lua, which compiles to C and native code.
 - [objecthub/swift-lispkit](https://github.com/objecthub/swift-lispkit) - Interpreter framework for Lisp-based extension and scripting languages on macOS and iOS. LispKit is based on the R7RS standard for Scheme. Its compiler generates bytecode for a virtual machine. LispKi
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
@@ -1720,7 +1720,7 @@
 
 ## gui 
 
-- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-th
+- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.
 - [ShaftUI/Shaft](https://github.com/ShaftUI/Shaft) - A cross-platform GUI framework for Swift, built for demanding workloads and developer ergonomics
 - [section83/MacYTDL](https://github.com/section83/MacYTDL) - A macOS GUI front-end for the YT-DLP video downloader
 - [Checkm8ra1n/yt-dlp-gui](https://github.com/Checkm8ra1n/yt-dlp-gui) - A GUI for yt-dlp for macOS
@@ -4464,7 +4464,7 @@
 
 ## programming-language 
 
-- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-th
+- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.
 - [edubart/nelua-lang](https://github.com/edubart/nelua-lang) - Minimal, efficient, statically-typed and meta-programmable systems programming language heavily inspired by Lua, which compiles to C and native code.
 - [apple/pkl](https://github.com/apple/pkl) - A configuration as code language with rich validation and tooling.
 - [kara-lang/Kara](https://github.com/kara-lang/Kara) - An experimental functional programming language with dependent types, inspired by Swift and Idris.
@@ -4496,7 +4496,7 @@
 ## python 
 
 - [net00-1/SW-DLT](https://github.com/net00-1/SW-DLT) - SW-DLT: a front end iOS Shortcut for yt-dlp & gallery-dl.
-- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-th
+- [James-HoneyBadger/GulfOfMexico](https://github.com/James-HoneyBadger/GulfOfMexico) - An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.
 - [mathialo/bython](https://github.com/mathialo/bython) - Python with braces. Because python is awesome, but whitespace is awful.
 - [Zaloog/blueutil-tui](https://github.com/Zaloog/blueutil-tui) - tui for Mac to interact with bluetooth devices via blueutil
 - [doronz88/pymobiledevice3](https://github.com/doronz88/pymobiledevice3) - Pure python3 implementation for working with iDevices (iPhone, etc...).
@@ -5338,7 +5338,7 @@
 - [Moya/Moya](https://github.com/Moya/Moya) - Network abstraction layer written in Swift.
 - [Kitura/Kitura](https://github.com/Kitura/Kitura) - A Swift web framework and HTTP server.
 - [compnerd/swift-build](https://github.com/compnerd/swift-build) - Alternate Swift Builds
-- [ChimeHQ/LanguageServerProtocol](https://github.com/ChimeHQ/LanguageServerProtocol) - Swift library for working with Language Server Protocol (LSP)
+- [jabin07/LanguageServerProtocol](https://github.com/jabin07/LanguageServerProtocol) - Swift library for working with Language Server Protocol (LSP)
 - [DoccZz/SwiftMarkdownBuilder](https://github.com/DoccZz/SwiftMarkdownBuilder) - `resultBuilder` support for `swift-markdown`
 - [orlandos-nl/MongoKitten](https://github.com/orlandos-nl/MongoKitten) - Native MongoDB driver for Swift, written in Swift
 - [oozoofrog/SwiftDemangle](https://github.com/oozoofrog/SwiftDemangle) - SwiftDemangling for Swift, clone from apple/swift/lib/Demangling
