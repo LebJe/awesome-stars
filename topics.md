@@ -179,7 +179,6 @@
 - [nextjs](#nextjs)
 - [nim](#nim)
 - [nlp](#nlp)
-- [no-code](#no-code)
 - [node](#node)
 - [nodejs](#nodejs)
 - [nosql](#nosql)
@@ -3200,10 +3199,6 @@
 
 - [Flight-School/sentences](https://github.com/Flight-School/sentences) - A command-line utility that splits natural language text into sentences.
 - [Flight-School/ner](https://github.com/Flight-School/ner) - A command-line utility for extracting names of people, places, and organizations from text on macOS.
-
-## no-code 
-
-- [gridaco/grida](https://github.com/gridaco/grida) - Grida — Open Canvas
 
 ## node 
 
