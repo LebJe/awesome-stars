@@ -133,7 +133,7 @@
 - [nmap/nmap](https://github.com/nmap/nmap) - Nmap - the Network Mapper. Github mirror of official SVN repository.
 - [palera1n/palera1n](https://github.com/palera1n/palera1n) - Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.
 - [c-ares/c-ares](https://github.com/c-ares/c-ares) - A C library for asynchronous DNS requests
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates wi
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVGL XML using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime
 - [klange/nyancat](https://github.com/klange/nyancat) - Nyancat in your terminal, rendered through ANSI escape sequences. This is the source for the Debian package `nyancat`.
 - [jdah/reloadhost](https://github.com/jdah/reloadhost) - POSIX-friendly live code reloading
 - [swiftlang/swift-foundation-icu](https://github.com/swiftlang/swift-foundation-icu) - 
@@ -1745,6 +1745,7 @@
 
 ## Swift 
 
+- [SwiftyMedia/Trop](https://github.com/SwiftyMedia/Trop) - YouTube Music client for iOS
 - [razzsecdev/Auvio](https://github.com/razzsecdev/Auvio) - BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android
 - [rajendra7169/blazify-ios](https://github.com/rajendra7169/blazify-ios) - Blazify for iPhone. A free, open-source music player in SwiftUI: streaming, local music, synced lyrics, equalizer. No ads, no tracking.
 - [maanya145/BitChord-iOS](https://github.com/maanya145/BitChord-iOS) - BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android
