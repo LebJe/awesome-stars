@@ -1256,6 +1256,7 @@
 
 ## downloader 
 
+- [itzzace/ytmace](https://github.com/itzzace/ytmace) - YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.
 - [itzzace/ytkace](https://github.com/itzzace/ytkace) - YTKACE is a free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization including liquid glass.
 - [dayanch96/Glow](https://github.com/dayanch96/Glow) - A simple, clean, and powerful tweak for Facebook
 - [jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui) - Open Video Downloader - A cross-platform GUI for youtube-dl made in Rust with Tauri and Vue + Typescript.
@@ -2014,6 +2015,7 @@
 
 ## ios 
 
+- [itzzace/ytmace](https://github.com/itzzace/ytmace) - YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.
 - [rajendra7169/blazify-ios](https://github.com/rajendra7169/blazify-ios) - Blazify for iPhone. A free, open-source music player in SwiftUI: streaming, local music, synced lyrics, equalizer. No ads, no tracking.
 - [maanya145/BitChord-iOS](https://github.com/maanya145/BitChord-iOS) - BitChord for iOS: a YouTube Music client for iPhone and iPad, ported from BitChord for Android
 - [astral-app/astral](https://github.com/astral-app/astral) - 🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.
