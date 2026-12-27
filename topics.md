@@ -3327,6 +3327,7 @@
 
 ## others 
 
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) - 
 - [SwiftyMedia/Trop](https://github.com/SwiftyMedia/Trop) - YouTube Music client for iOS
 - [Mark02-2012/MaxMusic](https://github.com/Mark02-2012/MaxMusic) - The best fork of YTMusicUltimate that adds more tweaks and more customizzation for downloaded songs for the YouTube Music app on iOS.
 - [Mark02-2012/MaxTube](https://github.com/Mark02-2012/MaxTube) - The best fork of YTPlus, the incredible enhancer for the YouTube app on iOS. Features over 100 customizable options, updated to the latest version without any subscription, and packed with even more t
