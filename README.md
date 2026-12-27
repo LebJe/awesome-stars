@@ -1088,6 +1088,7 @@
 
 ## Objective-C 
 
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) - 
 - [Jfishin/MacShack](https://github.com/Jfishin/MacShack) - Play your Mac and Windows games on an iPhone or iPad. No jailbreak.
 - [d1y/cyanide-ios](https://github.com/d1y/cyanide-ios) - iOS tweak runner built on top of the DarkSword kernel r/w exploit
 - [nfzerox/VirtualMacOniPad](https://github.com/nfzerox/VirtualMacOniPad) - People have dreamed of running macOS on iPad for more than a decade. Today, that dream comes true. With Virtual Mac, iPad finally breaks free from iPadOS, enabling pro apps like Xcode, Terminal, Final
