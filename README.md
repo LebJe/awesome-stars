@@ -100,7 +100,7 @@
 
 ## C 
 
-- [Mark02-2012/MaxMusic](https://github.com/Mark02-2012/MaxMusic) - The best fork of YTMusicUltimate that adds more tweaks and more customizzation for downloaded songs for the YouTube Music app on iOS.
+- [Mark02-2012/MaxMusic](https://github.com/Mark02-2012/MaxMusic) - The best fork of YTMusicUltimate that adds more features and customizzations for the YouTube Music app on iOS.
 - [ammaarreshi/WindowsiOS](https://github.com/ammaarreshi/WindowsiOS) - Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU, UEFI/ACPI/NVMe/xHCI/NetKVM, and Surface Laptop Ultra clamshell UI
 - [mackron/miniaudio](https://github.com/mackron/miniaudio) - Audio playback and capture library written in C, in a single source file.
 - [stackotter/swift-miniaudio](https://github.com/stackotter/swift-miniaudio) - A thin MiniAudio wrapper
@@ -134,7 +134,7 @@
 - [nmap/nmap](https://github.com/nmap/nmap) - Nmap - the Network Mapper. Github mirror of official SVN repository.
 - [palera1n/palera1n](https://github.com/palera1n/palera1n) - Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.
 - [c-ares/c-ares](https://github.com/c-ares/c-ares) - A C library for asynchronous DNS requests
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVGL XML using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and 
 - [klange/nyancat](https://github.com/klange/nyancat) - Nyancat in your terminal, rendered through ANSI escape sequences. This is the source for the Debian package `nyancat`.
 - [jdah/reloadhost](https://github.com/jdah/reloadhost) - POSIX-friendly live code reloading
 - [swiftlang/swift-foundation-icu](https://github.com/swiftlang/swift-foundation-icu) - 
@@ -1088,6 +1088,7 @@
 
 ## Objective-C 
 
+- [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) - lara customization toolbox ported to the ANE kernel R/W exploit.
 - [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) - 
 - [Jfishin/MacShack](https://github.com/Jfishin/MacShack) - Play your Mac and Windows games on an iPhone or iPad. No jailbreak.
 - [d1y/cyanide-ios](https://github.com/d1y/cyanide-ios) - iOS tweak runner built on top of the DarkSword kernel r/w exploit
@@ -2578,7 +2579,7 @@
 - [JohnSundell/Ink](https://github.com/JohnSundell/Ink) - A fast and flexible Markdown parser written in Swift.
 - [getGuaka/Prompt](https://github.com/getGuaka/Prompt) - Prompts the user for more information.
 - [jonasman/TeslaSwift](https://github.com/jonasman/TeslaSwift) - Swift library to access the Tesla API
-- [nicklockwood/SwiftFormat](https://github.com/nicklockwood/SwiftFormat) - A command-line tool and Xcode Extension for formatting Swift code
+- [swiftformat/SwiftFormat](https://github.com/swiftformat/SwiftFormat) - A command-line tool and Xcode Extension for formatting Swift code
 - [fyrts/Multipart](https://github.com/fyrts/Multipart) - A simple multipart MIME encoder that supports form-data, files and nesting.
 - [vi4m/vax](https://github.com/vi4m/vax) - Make persistent virtual machines on Docker
 - [jpsim/SourceKitten](https://github.com/jpsim/SourceKitten) - An adorable little framework and command line tool for interacting with SourceKit.
