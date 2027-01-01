@@ -62,6 +62,7 @@
 - [Svelte](#svelte)
 - [Swift](#swift)
 - [Teal](#teal)
+- [Text](#text)
 - [TypeScript](#typescript)
 - [V](#v)
 - [Vim Script](#vim-script)
@@ -2663,6 +2664,10 @@
 ## Teal 
 
 - [teal-language/cyan](https://github.com/teal-language/cyan) - The Teal build system and project manager
+
+## Text 
+
+- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 
 ## TypeScript 
 
